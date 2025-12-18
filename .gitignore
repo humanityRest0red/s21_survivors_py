@@ -1,4 +1,9 @@
-# Byte-compiled / optimized / DLL files
+# my
+token.py
+script.sh
+auth.json
+
+ # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
 *$py.class
